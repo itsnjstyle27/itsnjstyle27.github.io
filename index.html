@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Neerav Mishra | ML and Full-Stack Developer</title>
-  <meta name="description" content="Neerav Mishra, ML and full-stack developer at ABV-IIITM Gwalior. Projects that ship with the tests and benchmarks that prove them, and 33 merged open source pull requests.">
+  <meta name="description" content="Neerav Mishra, ML and full-stack developer at ABV-IIITM Gwalior. Projects that ship with the tests and benchmarks that prove them, and 54 merged open source pull requests.">
   <meta name="author" content="Neerav Mishra">
   <meta name="theme-color" content="#f4f2ec" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0e1013" media="(prefers-color-scheme: dark)">
@@ -12,7 +12,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://itsnjstyle27.github.io/">
   <meta property="og:title" content="Neerav Mishra | ML and Full-Stack Developer">
-  <meta property="og:description" content="Projects that ship with the tests and benchmarks that prove them, and 33 merged open source pull requests.">
+  <meta property="og:description" content="Projects that ship with the tests and benchmarks that prove them, and 54 merged open source pull requests.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <script>
     (function () {
@@ -111,9 +111,9 @@
               <li class="log-line" style="--i:0"><span class="pass">PASS</span><span class="log-name">ticketforge</span><span class="log-result"><b>200</b> buyers, one seat → <b>1 winner</b>, 199 clean 409s</span></li>
               <li class="log-line" style="--i:1"><span class="pass">PASS</span><span class="log-name">squirtle</span><span class="log-result"><b>2,000</b> buyers, 100 units → <b>0 oversold</b></span></li>
               <li class="log-line" style="--i:2"><span class="pass">PASS</span><span class="log-name">darkrai</span><span class="log-result">right tool on first try: <b>100%</b> vs 46% baseline</span></li>
-              <li class="log-line" style="--i:3"><span class="pass">PASS</span><span class="log-name">loomcart</span><span class="log-result"><b>132</b> automated tests, unit to end-to-end</span></li>
+              <li class="log-line" style="--i:3"><span class="pass">PASS</span><span class="log-name">loomcart</span><span class="log-result"><b>154</b> automated tests, unit to end-to-end</span></li>
               <li class="log-line" style="--i:4"><span class="pass">PASS</span><span class="log-name">moraine</span><span class="log-result">South Lhonak flagged <b>3rd of 570</b> before it burst</span></li>
-              <li class="log-line" style="--i:5"><span class="pass">PASS</span><span class="log-name">open-source</span><span class="log-result"><b>33</b> pull requests merged in 12 repos</span></li>
+              <li class="log-line" style="--i:5"><span class="pass">PASS</span><span class="log-name">open-source</span><span class="log-result"><b>54</b> pull requests merged in 15 repos</span></li>
             </ul>
             <p class="terminal-summary" style="--i:6">Proofs: <b>6 passed</b>, 6 total<br>$<span class="cursor" aria-hidden="true"></span></p>
           </div>
@@ -149,7 +149,7 @@
               <p class="project-desc">A ticketing platform built for on-sale rushes, where exactly one buyer must win each seat. PostgreSQL row locks taken in one global order make double-selling and deadlocks impossible, with Redis only as an accelerator.</p>
               <p class="proof"><span class="pass">PASS</span><span>200 simultaneous claims on one seat → exactly 1 winner and 199 clean 409s</span></p>
               <ul class="points">
-                <li>103 tests on real PostgreSQL; 500 overlapping multi-seat requests produce zero deadlocks, checked with mutation testing</li>
+                <li>136 tests, with the integration and concurrency suites on real PostgreSQL; 500 overlapping multi-seat requests produce zero deadlocks, checked with mutation testing</li>
                 <li>Idempotent payment confirmation across the callback, a signed webhook and a reconciler</li>
                 <li>Live seat map over WebSockets, transactional outbox, HMAC-signed QR tickets</li>
               </ul>
@@ -170,7 +170,7 @@
               <p class="project-meta">Full-stack · Recommender systems</p>
               <h3>LoomCart</h3>
               <p class="project-desc">A production-style fashion store on Next.js 16 that learns each shopper's taste, explains every recommendation it makes, and A/B-tests whether personalisation actually beats plain popularity.</p>
-              <p class="proof"><span class="pass">PASS</span><span>132 automated tests: 79 unit, 31 integration, 22 end-to-end</span></p>
+              <p class="proof"><span class="pass">PASS</span><span>154 automated tests: 86 unit, 46 integration, 22 end-to-end</span></p>
               <ul class="tags" aria-label="Built with">
                 <li>Next.js 16</li><li>TypeScript</li><li>PostgreSQL</li><li>Prisma</li><li>Redis</li><li>Razorpay</li><li>Docker</li>
               </ul>
@@ -213,7 +213,7 @@
             <div class="project-body">
               <p class="project-meta">AI and ML · Agents</p>
               <h3>Darkrai</h3>
-              <p class="project-desc">A plan-and-execute agent that turns a goal into a task graph, picks a tool for each step with a contextual-bandit policy, runs it in a sandbox and has an independent evaluator verify the result. Runs fully offline on its own fine-tuned 22M-parameter MiniLM.</p>
+              <p class="project-desc">A plan-and-execute agent that turns a goal into a task graph, picks a tool for each step with a contextual-bandit policy, runs it in a sandbox and has an independent evaluator verify the result. Runs fully offline on its own fine-tuned 22M-parameter MiniLM. On 99 short, everyday questions written before the tuning, correct answers rose from 49.5% to 92.9%.</p>
               <p class="proof"><span class="pass">PASS</span><span>Right tool on the first try for 100% of held-out tasks over 5 seeds, vs 46% for a similarity baseline</span></p>
               <ul class="tags" aria-label="Built with">
                 <li>Python</li><li>PyTorch</li><li>Transformers</li><li>FastAPI</li><li>PostgreSQL</li><li>React</li>
@@ -297,7 +297,7 @@
             <div class="role-content">
               <div>
                 <h3>Open Source Contributor</h3>
-                <p class="role-org">33 pull requests merged across 12 repositories</p>
+                <p class="role-org">54 pull requests merged across 15 repositories</p>
               </div>
               <p class="role-summary">Security rules for Kubernetes, backend fixes in a Kubernetes UI, a router bug in a web framework, docs on MDN, and fixes in mathematics and medical-records software. Every one went through review by the project's maintainers before it was merged.</p>
 
@@ -307,10 +307,16 @@
                 </div>
                 <ul class="oss-list">
                   <li class="oss-row">
-                    <span class="oss-name"><a href="https://github.com/kubescape/kubescape/pulls?q=is%3Apr+author%3Aitsnjstyle27+is%3Amerged" target="_blank" rel="noopener">Kubescape</a><span class="oss-kind">Kubernetes security scanner</span></span>
-                    <span class="oss-what">RBAC risk rules that missed impersonation through RoleBindings, pods/exec access, escalate grants and deletecollection; scan, watch and config fixes</span>
-                    <span class="oss-count">11<span class="oss-bar" style="--n:11"></span></span>
-                    <a class="oss-link" href="https://github.com/kubescape/kubescape/pulls?q=is%3Apr+author%3Aitsnjstyle27+is%3Amerged" target="_blank" rel="noopener" aria-label="Kubescape pull requests" tabindex="-1"><svg class="icon-sm" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                    <span class="oss-name"><a href="https://github.com/search?q=org%3Akubescape+author%3Aitsnjstyle27+is%3Apr+is%3Amerged&amp;type=pullrequests" target="_blank" rel="noopener">Kubescape</a><span class="oss-kind">Kubernetes security scanner</span></span>
+                    <span class="oss-what">RBAC risk rules that missed impersonation through RoleBindings, pods/exec access, escalate grants and deletecollection; scanning of Terraform files and repository links; image checks, watch and config fixes</span>
+                    <span class="oss-count">26<span class="oss-bar" style="--n:26"></span></span>
+                    <a class="oss-link" href="https://github.com/search?q=org%3Akubescape+author%3Aitsnjstyle27+is%3Apr+is%3Amerged&amp;type=pullrequests" target="_blank" rel="noopener" aria-label="Kubescape pull requests" tabindex="-1"><svg class="icon-sm" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                  </li>
+                  <li class="oss-row">
+                    <span class="oss-name"><a href="https://github.com/pipe-cd/pipecd/pulls?q=is%3Apr+author%3Aitsnjstyle27+is%3Amerged" target="_blank" rel="noopener">PipeCD</a><span class="oss-kind">Continuous delivery</span></span>
+                    <span class="oss-what">RBAC policy checks in the role dialog, ANSI codes in the log viewer, webhook headers, image pull Secrets for variants, and clearer Terraform and Kubernetes errors</span>
+                    <span class="oss-count">7<span class="oss-bar" style="--n:7"></span></span>
+                    <a class="oss-link" href="https://github.com/pipe-cd/pipecd/pulls?q=is%3Apr+author%3Aitsnjstyle27+is%3Amerged" target="_blank" rel="noopener" aria-label="PipeCD pull requests" tabindex="-1"><svg class="icon-sm" aria-hidden="true"><use href="#i-arrow"/></svg></a>
                   </li>
                   <li class="oss-row">
                     <span class="oss-name"><a href="https://github.com/sagemath/sage/pulls?q=is%3Apr+author%3Aitsnjstyle27+is%3Amerged" target="_blank" rel="noopener">SageMath</a><span class="oss-kind">Mathematics software</span></span>
@@ -343,22 +349,16 @@
                     <a class="oss-link" href="https://github.com/mdn/content/pulls?q=is%3Apr+author%3Aitsnjstyle27+is%3Amerged" target="_blank" rel="noopener" aria-label="MDN pull requests" tabindex="-1"><svg class="icon-sm" aria-hidden="true"><use href="#i-arrow"/></svg></a>
                   </li>
                   <li class="oss-row">
-                    <span class="oss-name"><a href="https://github.com/pipe-cd/pipecd/pulls?q=is%3Apr+author%3Aitsnjstyle27+is%3Amerged" target="_blank" rel="noopener">PipeCD</a><span class="oss-kind">Continuous delivery</span></span>
-                    <span class="oss-what">RBAC policy checks in the role dialog, and ANSI codes in the log viewer</span>
+                    <span class="oss-name"><a href="https://github.com/sugarlabs/musicblocks/pulls?q=is%3Apr+author%3Aitsnjstyle27+is%3Amerged" target="_blank" rel="noopener">Music Blocks</a><span class="oss-kind">Sugar Labs</span></span>
+                    <span class="oss-what">Reading E♯ and F♭ as note names instead of solfège, and mode examples in the guide</span>
                     <span class="oss-count">2<span class="oss-bar" style="--n:2"></span></span>
-                    <a class="oss-link" href="https://github.com/pipe-cd/pipecd/pulls?q=is%3Apr+author%3Aitsnjstyle27+is%3Amerged" target="_blank" rel="noopener" aria-label="PipeCD pull requests" tabindex="-1"><svg class="icon-sm" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                    <a class="oss-link" href="https://github.com/sugarlabs/musicblocks/pulls?q=is%3Apr+author%3Aitsnjstyle27+is%3Amerged" target="_blank" rel="noopener" aria-label="Music Blocks pull requests" tabindex="-1"><svg class="icon-sm" aria-hidden="true"><use href="#i-arrow"/></svg></a>
                   </li>
                   <li class="oss-row">
                     <span class="oss-name"><a href="https://github.com/nuxt/ui/pulls?q=is%3Apr+author%3Aitsnjstyle27+is%3Amerged" target="_blank" rel="noopener">Nuxt UI</a><span class="oss-kind">Vue component library</span></span>
                     <span class="oss-what">Select and SelectMenu corners inside a FieldGroup</span>
                     <span class="oss-count">1<span class="oss-bar" style="--n:1"></span></span>
                     <a class="oss-link" href="https://github.com/nuxt/ui/pulls?q=is%3Apr+author%3Aitsnjstyle27+is%3Amerged" target="_blank" rel="noopener" aria-label="Nuxt UI pull requests" tabindex="-1"><svg class="icon-sm" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                  </li>
-                  <li class="oss-row">
-                    <span class="oss-name"><a href="https://github.com/sugarlabs/musicblocks/pulls?q=is%3Apr+author%3Aitsnjstyle27+is%3Amerged" target="_blank" rel="noopener">Music Blocks</a><span class="oss-kind">Sugar Labs</span></span>
-                    <span class="oss-what">Reading E♯ and F♭ as note names instead of solfège</span>
-                    <span class="oss-count">1<span class="oss-bar" style="--n:1"></span></span>
-                    <a class="oss-link" href="https://github.com/sugarlabs/musicblocks/pulls?q=is%3Apr+author%3Aitsnjstyle27+is%3Amerged" target="_blank" rel="noopener" aria-label="Music Blocks pull requests" tabindex="-1"><svg class="icon-sm" aria-hidden="true"><use href="#i-arrow"/></svg></a>
                   </li>
                   <li class="oss-row">
                     <span class="oss-name"><a href="https://github.com/AOSSIE-Org/BabyNest/pulls?q=is%3Apr+author%3Aitsnjstyle27+is%3Amerged" target="_blank" rel="noopener">BabyNest</a><span class="oss-kind">AOSSIE</span></span>
@@ -374,8 +374,8 @@
                   </li>
                 </ul>
                 <div class="oss-foot">
-                  <span>OpenMRS counts two repositories: the cohort builder and the patient chart.</span>
-                  <a class="text-link" href="https://github.com/search?q=author%3Aitsnjstyle27+is%3Apr+is%3Amerged&amp;type=pullrequests" target="_blank" rel="noopener">Every merged PR on GitHub<svg class="icon-sm" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                  <span>Kubescape counts four repositories (the scanner, its rules, its admission policies and a Git link parser) and OpenMRS two (the cohort builder and the patient chart).</span>
+                  <a class="text-link" href="https://github.com/search?q=author%3Aitsnjstyle27+is%3Apr+is%3Amerged+-user%3Aitsnjstyle27+-user%3ASK8-infi+-user%3Asinghsrijan46&amp;type=pullrequests" target="_blank" rel="noopener">Every merged PR on GitHub<svg class="icon-sm" aria-hidden="true"><use href="#i-arrow"/></svg></a>
                 </div>
               </div>
 

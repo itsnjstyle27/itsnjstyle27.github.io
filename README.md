@@ -26,7 +26,8 @@ then visit http://localhost:8000.
 
 - **Availability:** the pill at the top of the hero ("Open to remote internships · Available now") and the contact paragraph.
 - **Numbers:** the `proofs.log` panel in the hero and the "Merged" column in the open source list. Recount merged PRs with
-  `gh search prs --author itsnjstyle27 --merged --limit 100`.
+  `gh search prs --author itsnjstyle27 --merged --limit 100 -- -user:itsnjstyle27 -user:SK8-infi -user:singhsrijan46`
+  (this leaves out your own repositories and two shared student projects).
 - **A new project:** copy one `<article class="project">` block, give it `data-tags` from `fullstack`, `systems`, `ml`, and update the counts on the filter buttons.
 - **Resume:** replace `assets/Neerav-Mishra-Resume.pdf` with the new file under the same name.
 

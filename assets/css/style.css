@@ -1014,7 +1014,7 @@ ul {
 .oss-head,
 .oss-row {
   display: grid;
-  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.6fr) 4.5rem 2.5rem;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.6fr) 6.75rem 2.5rem;
   gap: 16px;
   align-items: center;
   padding: 14px 20px;
@@ -1075,7 +1075,7 @@ ul {
   height: 6px;
   border-radius: 3px;
   background: var(--accent);
-  width: calc(var(--n) * 4px);
+  width: calc(var(--n) * 3px);
 }
 
 .oss-link {
