@@ -30,6 +30,7 @@
       }
       syncToggle();
     });
+    darkQuery.addEventListener("change", syncToggle);
     syncToggle();
   }
 
